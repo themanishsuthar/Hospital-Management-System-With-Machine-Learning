@@ -1,0 +1,9 @@
+model,target,RMSE,MAE,MAPE(%),R2
+Prophet Time-Series Regressor,opd_patients,230.54,183.16,2.91,0.884
+XGBoost Regressor,opd_patients,260.35,202.95,3.19,0.852
+LSTM Neural Network,opd_patients,301.41,237.01,3.71,0.8017
+Naive Lag-7 Baseline,opd_patients,323.62,259.56,4.14,0.7714
+Prophet Time-Series Regressor,emergency_patients,21.71,17.44,3.78,0.5931
+XGBoost Regressor,emergency_patients,22.59,17.81,3.86,0.5595
+LSTM Neural Network,emergency_patients,23.57,18.64,4.01,0.5204
+Naive Lag-7 Baseline,emergency_patients,32.47,25.65,5.56,0.09
