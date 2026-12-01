@@ -32,6 +32,7 @@ RANDOM_SEED = 42
 # Forecasting Defaults
 DEFAULT_HORIZON_DAYS = 7
 SUPPORTED_HORIZONS = [7, 14, 30]
+BEST_MODEL_NAME = "Prophet Time-Series Regressor"
 
 # Resource Planning Baseline Rules (IPHS Guidelines - Pending User Approval)
 DEFAULT_PATIENTS_PER_OPD_DOCTOR = 45.0
